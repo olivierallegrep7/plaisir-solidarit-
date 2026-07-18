@@ -1,0 +1,13 @@
+plaisir-solidarite/
+│
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── images/
+├── docs/
+├── favicon.ico
+├── robots.txt
+├── sitemap.xml
+└── README.md
